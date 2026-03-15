@@ -1,0 +1,16 @@
+2026-03-14 06:50:45,103 - telegram_bot - INFO - Telegram bot started successfully.
+2026-03-14 06:50:45,103 - telegram_bot - WARNING - Rate limit approaching for API calls.
+2026-03-14 06:50:45,108 - telegram_bot - ERROR - An error occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\work\telegram_bot_logs\test.py", line 21, in create_example_log
+    result = 1 / 0
+             ~~^~~
+ZeroDivisionError: division by zero
+2026-03-14 06:51:55,437 - telegram_bot - INFO - Telegram bot started successfully.
+2026-03-14 06:51:55,437 - telegram_bot - WARNING - Rate limit approaching for API calls.
+2026-03-14 06:51:55,437 - telegram_bot - ERROR - An error occurred: division by zero
+Traceback (most recent call last):
+  File "c:\Users\Admin\work\telegram_bot_logs\test.py", line 21, in create_example_log
+    result = 1 / 0
+             ~~^~~
+ZeroDivisionError: division by zero
